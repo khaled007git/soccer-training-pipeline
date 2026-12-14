@@ -1,0 +1,14 @@
+session_id,session_date,category,minutes
+S001,2026-08-31,technical,45
+S002,2026-09-01,team,90
+S003,2026-09-03,strength,50
+S004,2026-09-05,team,75
+S005,2026-09-06,match,90
+S006,2026-09-07,conditioning,40
+S007,2026-09-08,technical,60
+S008,2026-09-09,strength,45
+S009,2026-09-11,team,80
+S010,2026-09-13,match,90
+S007,2026-09-10,team,65
+S011,2026-09-31,technical,30
+S012,2026-09-12,team,0
